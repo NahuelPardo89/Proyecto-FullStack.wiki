@@ -1,1 +1,2 @@
-Welcome to the Proyecto-FullStack wiki!
+Este repositorio pertenece al proyecto integrador del módulo Programador FullStack de la carrera Tecnicatura en Desarrollo Web y Aplicaciones Móviles del Instituto Superior Politécnico de Córdoba. 
+ El mismo se basa en el desarrollo de una página web para el complejo deportivo A.M.P.A. mediante el cual los afiliados/clientes podrán reservar turno para el uso de la instalaciones del complejo (Gimnasio, canchas de futbol, tenis, paddle,basquet)
