@@ -4,4 +4,5 @@
 -El día 26/09/2022 se definieron las User Storys y las Task a realizar en los sprint
 
 -El dia 02/10/2022 se definió la idea de mapa de sitio
+- 04/10/2022: Sprint Review:
 
