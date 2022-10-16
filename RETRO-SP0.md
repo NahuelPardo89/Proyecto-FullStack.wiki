@@ -10,3 +10,9 @@
 |  Adaptación a adversidades y cambio de tareas | |
 |  Compromiso | |
 |  Escucha activa |  |
+
+## Acciones
+- [ ] Realizar alguna de las capacitaciones
+- [ ] Revisar input
+- [ ] Organizarnos mejor en los aportes de cada uno.
+- [ ] Asignación de isuues
