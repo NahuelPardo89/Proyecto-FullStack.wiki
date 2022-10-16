@@ -1,1 +1,0 @@
-Acá encontraremos las retrospectiva de los sprint
