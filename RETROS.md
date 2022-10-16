@@ -1,1 +1,1 @@
-acá encontraremos las retros de los sprint
+Acá encontraremos las retrospectiva de los sprint
