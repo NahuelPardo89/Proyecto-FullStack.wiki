@@ -1,0 +1,27 @@
+# Sprint 0
+- [x] Logra conectarse al repositorio GitHub (colaboradores).
+- [x] Logra agregar Issues como Historia de Usuarios, se sugiere agregar Mínimo 20.
+- [x] Logra agregar Milestone por Sprints: Se debe agregar un hito o milestone, que engloba al sprint con fechas de inicio y final.
+- [x] Logra realizar Commit: queda registro de participación de todos los miembros del grupo
+- [x] Logra crear Wiki con registro de ceremonias por SPRINT (daily, review, retrospective) y novedades del equipo
+- [x] Respeta Nomenclatura de las issues sugeridas
+- [x] Asigna y distribuye issues a cada miembro del equipo: 
+- [x] Logra documentar el proyecto mediante en IEEE 830 para el cliente:  más requerimientos.
+- [x] Utiliza kanban (Product Backlog, ToDo, In process, Finished).
+- [x] Logra Esquematizar el proyecto web (Mapa de sitio)
+
+# Sprint 1
+
+**En relación al Frontend:**
+- [x] Logra crear una estructura de carpetas de la web de manera prolija/ordenada y respetando reglas de nomenclatura en nombres de archivos y carpetas:
+- [x] Logra crear la estructura semántica en todas las páginas web de la aplicación web (etiquetas semánticas):
+- [x] Logra la navegación funcional de la web
+- [x] Logra agregar estilos CSS
+- [x] Logra el web responsive
+- [x] Logra agregar Bootstrap
+
+**En relación al Backend:**
+- [x] Logra diseñar el modelo de datos conceptual (DER): 
+- [x] Logra diseñar el modelo de datos lógico (Modelo Relacional) a partir del DER: (debe estar mínimo en 3ra forma normal - revisar)
+- [x] Logra diseñar el diagrama de clases
+- [x] Logra esquematizar mínimo un modelo MVC.
