@@ -5,3 +5,6 @@ En nuestra primera reunión se hicieron las primeras planificaciones. Se habló 
 
 # Planning Sprint 1 
 Esta reunión fue un poco más extensa, ya que los requerimientos eran mayores y había que implementar todas las nuevas habilidades que estábamos aprendiendo. Quedamos en que más allá de realizar tareas individuales entre todos nos ayudaríamos cada vez que lo necesitemos. Porque nuestro grupo es bastante variado en cuanto a los conocimientos que poseemos cada uno, desde gente que arranca de cero hasta los compañeros que tienen más conocimientos o más facilidad.
+
+# Planning Sprint 2
+En esta reunión se constató lo que ya estaba hecho del Sprint 2 (ya que algunos puntos ya se habían ido adelantando)  y lo que nos faltaba hacer, con el fin de dividir las tareas y poder así emplear bien nuestro tiempo. También nos sacamos dudas con respecto a todo el material de aprendizaje nuevo, compartiendo videos que nos guíen en esta nueva parte del proyecto. 
