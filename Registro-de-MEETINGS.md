@@ -43,6 +43,8 @@
 # Sprint 2
 **Del 17/10 al 14/11**
 
+`Daily 30/10` Al haber avanzado bastante en el Sprint anterior con puntos que correspondían a este Sprint no quedan tantos pendientes, así que dividimos las tareas para que todos tengamos algo para hacer.
+
 `Daily 02/11` Se Empezó a planificar el desarrollo de la página del grupo en Wordpress.
 
 `Daily 04/11` Se habló sobre las Clases, ya que había 1 pendiente, con el fin de poder probar el backend y ultimar detalles. Se habló un poco más acerca de la página de Wordpress y los requerimientos que tenía.
