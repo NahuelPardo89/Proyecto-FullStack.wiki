@@ -39,3 +39,6 @@
 `Daily 14/10` Se terminó y presentó el estilo del Aside de la web. Se sugirió una modificación para la página de Contacto, la cual fue aprobada. 
 
 `Daily 15/10` Se hicieron y presentaron últimos retoques en la web. Se hizo el index en inglés y también se despejaron dudas sobre la Modularización.
+
+# Sprint 2
+**Del 17/10 al 15/11**
