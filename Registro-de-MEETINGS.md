@@ -41,4 +41,14 @@
 `Daily 15/10` Se hicieron y presentaron últimos retoques en la web. Se hizo el index en inglés y también se despejaron dudas sobre la Modularización.
 
 # Sprint 2
-**Del 17/10 al 15/11**
+**Del 17/10 al 14/11**
+
+`Daily 02/11` Se Empezó a planificar el desarrollo de la página del grupo en Wordpress.
+
+`Daily 04/11` Se habló sobre las Clases, ya que había 1 pendiente, con el fin de poder probar el backend y ultimar detalles. Se habló un poco más acerca de la página de Wordpress y los requerimientos que tenía.
+
+`Daily 06/11` Se ultimaron detalles pequeños de la página AMPA y se finalizó con la de Wordpress (solo falta que cada uno agregue su CV).
+
+
+
+
