@@ -25,3 +25,18 @@
 - [x] Logra diseñar el modelo de datos lógico (Modelo Relacional) a partir del DER: (debe estar mínimo en 3ra forma normal - revisar)
 - [x] Logra diseñar el diagrama de clases
 - [x] Logra esquematizar mínimo un modelo MVC.
+
+# Sprint 2
+
+- [x] Rama main con 3 carpetas: front, Back y documentación
+- [x] Sitio funcional en hosting remoto de Sitio Institucional en WordPress
+- [x] Video demo del producto
+
+**En relación al Frontend:**
+- [x] Funcionalidad con JavaScript en formularios. Validar por tipos de inputs
+- [x] En subcarpeta, subdominio o linkeado al repositorio de GitHub
+
+**En relación al Backend:**
+- [x] Script de la BD en MySQL
+- [x] Consultas : Insert - Select - Update - JOIN
+- [x] Modelo de Caso de Uso de cada modularización.(1 CRUD (Python))
