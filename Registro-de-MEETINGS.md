@@ -51,6 +51,17 @@
 
 `Daily 06/11` Se ultimaron detalles pequeños de la página AMPA y se finalizó con la de Wordpress (solo falta que cada uno agregue su CV).
 
+`Daily 07/11` Se tocaron varios temas (pequeñas cosas que faltaban terminar de pulir: modelos, conexión con base de datos y algunas consultas de los CV para Wordpress).
+
+`Daily 10/11` Se habló sobre el CRUD, algunas dudas. Y se probó su funcionamiento. 
+
+`Daily 11/11` Surgieron dudas sobre arreglo del responsive de frontend y se habló sobre que cosas había que controlar para que ya todo vaya quedando finalizado.
+
+`Daily 10/11` Se habló sobre como hacer el video del proyecto. 
+
+`Daily 13/11` Se ultimaron detalles del video y dividimos las partes sobre la que hablaría cada uno.
+
+
 
 
 
