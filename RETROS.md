@@ -24,7 +24,7 @@
 
 |Que hicimos bien? | Qué podemos mejorar? |
 | ------ | ------ |
-|  Buena comunicación| coordinación de actividades |
+|  Buena comunicación| Coordinación de actividades |
 |  Buen uso de  los canales de comunicación | Revisar los contenidos|
 |  Lindo equipo de trabajo | Realizar la asignación de las issues |
 |  Aportación de ideas |  |
@@ -35,5 +35,22 @@
 - [ ] No olvidarse de crear las issues
 - [ ] Organizarnos mejor en los aportes de cada uno.
 - [ ] Preguntar lo que no se entiende
+
+# **Sprint 2**  
+17/10/2022 AL  14/11/2022
+
+|Que hicimos bien? | Qué podemos mejorar? |
+| ------ | ------ |
+| Mejoramos la comunicación| Participación de algunos integrantes|
+| Fluidez para encarar las tareas| Distribución de tareas|
+| Compromiso| Organización del tiempo para la solución de tareas|
+| Cumplir con las fechas establecidas | Compromiso con el equipo |
+| Apoyo mutuo| |
+|   |  |
+
+**Acciones**
+- [ ] Mayor participación 
+- [ ] Compromiso individual y colectivo
+- [ ] responsabilidad
 
 
