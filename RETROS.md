@@ -1,4 +1,5 @@
-# **Sprint 0** 
+# Proyecto FullStack 2022
+## **Sprint 0** 
 17/09/2022  AL  03/10/2022
 
 |Que hicimos bien? | Qué podemos mejorar? |
@@ -19,7 +20,7 @@
 - [ ] Asignación de isuues
 
 
-# **Sprint 1**  
+## **Sprint 1**  
 03/10/2022  AL  17/10/2022
 
 |Que hicimos bien? | Qué podemos mejorar? |
@@ -36,7 +37,7 @@
 - [ ] Organizarnos mejor en los aportes de cada uno.
 - [ ] Preguntar lo que no se entiende
 
-# **Sprint 2**  
+## **Sprint 2**  
 17/10/2022 AL  14/11/2022
 
 |Que hicimos bien? | Qué podemos mejorar? |
@@ -54,3 +55,4 @@
 - [ ] responsabilidad
 
 
+# Proyecto E-commerce 2023
