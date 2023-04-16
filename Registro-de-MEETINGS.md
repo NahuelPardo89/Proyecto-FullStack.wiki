@@ -1,4 +1,5 @@
-# Sprint 0
+# Proyecto FullStack 2022
+## Sprint 0
 **Del 17/09 al 03/10**
 
 `Daily 17/09` Se decidió ir completando el documento IEEE830 y escribir las US y TK entre todos. También hablamos del mapa de sitio y se asignó la tarea.
@@ -19,7 +20,7 @@
 
 `Daily 03/10` Última reunión. Se agregaron más US y TK. Repaso del documento IEEE830. Se dio por finalizado el Sprint 0.
 
-# Sprint 1
+## Sprint 1
 **Del 03/10 al 17/10**
 
 `Daily 03/10` Se comenzó con la estructura html de la página de inicio de la web. También se creó página de registro.
@@ -40,7 +41,7 @@
 
 `Daily 15/10` Se hicieron y presentaron últimos retoques en la web. Se hizo el index en inglés y también se despejaron dudas sobre la Modularización.
 
-# Sprint 2
+## Sprint 2
 **Del 17/10 al 14/11**
 
 `Daily 30/10` Al haber avanzado bastante en el Sprint anterior con puntos que correspondían a este Sprint no quedan tantos pendientes, así que dividimos las tareas para que todos tengamos algo para hacer.
@@ -61,8 +62,11 @@
 
 `Daily 13/11` Se ultimaron detalles del video y dividimos las partes sobre la que hablaría cada uno.
 
-Proyecto E-Commerse 2023:
-`Daily 16/04/23`: Reunión para implementar los requisitos del Sprint 0 del proyecto 2023
+# Proyecto E-Commerse 2023:
+## Sprint 0
+**Del 10/04/2023 al 21/04/2023**
+
+`Daily 16/04/23`: Reunión para implementar los requisitos del Sprint 0 del proyecto 2023.
 
 
 
