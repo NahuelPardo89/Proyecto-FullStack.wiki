@@ -62,7 +62,7 @@
 `Daily 13/11` Se ultimaron detalles del video y dividimos las partes sobre la que hablaría cada uno.
 
 Proyecto E-Commerse 2023:
-'Daily' 16/04/23: Reunión para implementar los requisitos del Sprint 0 del proyecto 2023
+`Daily 16/04/23`: Reunión para implementar los requisitos del Sprint 0 del proyecto 2023
 
 
 
