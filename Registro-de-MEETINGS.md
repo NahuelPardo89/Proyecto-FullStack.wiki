@@ -62,7 +62,7 @@
 
 `Daily 13/11` Se ultimaron detalles del video y dividimos las partes sobre la que hablaría cada uno.
 
-# Proyecto E-Commerse 2023:
+# Proyecto E-Commerce 2023:
 ## Sprint 0
 **Del 10/04/2023 al 21/04/2023**
 
