@@ -1,4 +1,5 @@
-# Sprint 0
+# Proyecto FullStack 2022
+## Sprint 0
 - [x] Logra conectarse al repositorio GitHub (colaboradores).
 - [x] Logra agregar Issues como Historia de Usuarios, se sugiere agregar Mínimo 20.
 - [x] Logra agregar Milestone por Sprints: Se debe agregar un hito o milestone, que engloba al sprint con fechas de inicio y final.
@@ -10,7 +11,7 @@
 - [x] Utiliza kanban (Product Backlog, ToDo, In process, Finished).
 - [x] Logra Esquematizar el proyecto web (Mapa de sitio)
 
-# Sprint 1
+## Sprint 1
 
 **En relación al Frontend:**
 - [x] Logra crear una estructura de carpetas de la web de manera prolija/ordenada y respetando reglas de nomenclatura en nombres de archivos y carpetas:
@@ -26,7 +27,7 @@
 - [x] Logra diseñar el diagrama de clases
 - [x] Logra esquematizar mínimo un modelo MVC.
 
-# Sprint 2
+## Sprint 2
 
 - [x] Rama main con 3 carpetas: front, Back y documentación
 - [x] Sitio funcional en hosting remoto de Sitio Institucional en WordPress
@@ -40,3 +41,5 @@
 - [x] Script de la BD en MySQL
 - [x] Consultas : Insert - Select - Update - JOIN
 - [x] Modelo de Caso de Uso de cada modularización.(1 CRUD (Python))
+
+# Proyecto E-commerce 2023
