@@ -44,10 +44,19 @@
 
 # Proyecto E-commerce 2023
 
-## Sprint 1
+## Sprint 0
+
 - [x] Logra conectarse al repositorio GitHub (colaboradores)
-- [x]
-- [x]
-- [x]
+- [x] Logra agregar Issues como Historia de Usuarios, respetando la nomenclatura sugerida.
+- [x] Logra crear Milestone por Sprints.
+- [x] Logra crear Wiki con registro de ceremonias por SPRINT (daily, review, retrospective) y novedades del equipo.
+- [x] Logra documentar el proyecto mediante en IEEE 830 para el cliente: más requerimientos.
+- [x] Utiliza kanban (Product Backlog, ToDo, In process, Finished).
+- [x] Logra crear diagramas casos de uso 
+- [x] Logra crear diagramas de clase
+- [x] Logra mejorar el modelo de datos lógico en base a los nuevos requerimientos(e-commerce)
+
+## Sprint 1
+
 - [x]
 - [x]
