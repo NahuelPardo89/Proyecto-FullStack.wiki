@@ -56,3 +56,55 @@
 
 
 # Proyecto E-commerce 2023
+
+## **Sprint 0**  
+10/04/2023 - 21/04/2023
+
+|Que hicimos bien? | Qué podemos mejorar? |
+| ------ | ------ |
+| Cumplir con las fechas establecidas | Participación de algunos integrantes|
+| Buena comunicación| Compromiso con el equipo  |
+|distribución de tareas| Organización del tiempo para la solución de tareas|
+|   |  |
+
+**Acciones**
+- [ ] distribución de tareas
+- [ ] Compromiso individual y colectivo
+- [ ] responsabilidad
+
+
+
+## **Sprint 1**  
+24/04/2023 - 07/05/2023
+
+|Que hicimos bien? | Qué podemos mejorar? |
+| ------ | ------ |
+| Cumplir con las fechas establecidas | Participación de algunos integrantes|
+| Buena comunicación| Mayor compromiso|
+|distribución de tareas| Organización del tiempo para la solución de tareas|
+| | Compromiso con el equipo |
+|   |  |
+
+**Acciones**
+- [ ] distribución de tareas
+- [ ] Compromiso individual y colectivo
+- [ ] responsabilidad
+- [ ] dedicarle el tiempo necesario
+
+## **Sprint 2**  
+08/05/2023 -  21/05/2023 
+
+|Que hicimos bien? | Qué podemos mejorar? |
+| ------ | ------ |
+| Cumplir con las fechas establecidas | Participación de algunos integrantes|
+| apoyarnos como equipo | Mayor compromiso con las tareas|
+|| distribución de tareas|
+| | Compromiso con el equipo |
+| ||
+
+**Acciones**
+- [ ] distribución de tareas
+- [ ] Compromiso individual y colectivo
+- [ ] responsabilidad
+- [ ] dedicarle el tiempo necesario
+
