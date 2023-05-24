@@ -109,7 +109,28 @@ Issues
 
 ## Sprint 3
 
-- [x]
-- [x]
-- [x]
-- [x]
+- [ ] Logra conectar
+los servicios en
+Angular con las
+API Rest
+implementadas
+en Django
+- [ ] Logra
+incorporar
+Login funcional
+con consumo
+de datos.
+- [ ] Logra la
+comunicación
+entre
+componentes
+- [ ] Logra
+implementar
+API con
+funcionalidad
+para login
++JWT
+- [ ]
+- [ ]
+- [ ]
+- [ ]- [ ]
