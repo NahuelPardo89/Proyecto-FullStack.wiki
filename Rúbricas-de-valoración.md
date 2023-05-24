@@ -43,3 +43,11 @@
 - [x] Modelo de Caso de Uso de cada modularización.(1 CRUD (Python))
 
 # Proyecto E-commerce 2023
+
+## Sprint 1
+- [x] Logra conectarse al repositorio GitHub (colaboradores)
+- [x]
+- [x]
+- [x]
+- [x]
+- [x]
