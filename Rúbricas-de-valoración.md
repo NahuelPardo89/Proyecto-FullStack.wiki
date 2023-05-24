@@ -130,7 +130,61 @@ API con
 funcionalidad
 para login
 +JWT
+- [ ] Logra crear
+CRUD en SQL:
+select- insert -
+update - delete -
+JOIN.
+- [ ] Logra realizar
+Commit: queda
+registro de
+participación de
+todos los
+miembros del
+grupo.
+- [ ] Logra crear una
+versión Draft del
+código fuente
+(Git y GitHub)
+- [ ] Logra mantener
+actualizado el
+Kanban del
+proyecto
+- [ ] Logra mantener
+actualizado el
+doc IEEE830
+- [ ] Logra mantener
+actualizado el
+flujo de las
+Issues
+
+## Sprint 4
+
+- [ ] Logra una
+aplicacion
+funcional
+completa con
+JWT
+implementado
+desde Front
+- [ ] Logra
+implementar el
+manejo de
+errores en
+Servicios
+(Frontend).
+- [ ] Logra
+implementar el
+manejo de
+errores
+(Backend).
+- [ ] Logra realizar
+Commit: queda
+registro de
+participación de
+todos los
+miembros del
+grupo.
 - [ ]
 - [ ]
 - [ ]
-- [ ]- [ ]
