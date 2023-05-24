@@ -58,5 +58,58 @@
 
 ## Sprint 1
 
+- [x] Logra crear SPA con módulos, componentes y routing en Angular (HOME, REGISTRO, LOGIN, DASHBOARD, PRODUCTO o SERVICIOS, entre otros)
+- [x] Logra implementar las clases en Python en base al diagrama de clases
+- [x] Logra realizar Commit: queda registro de participación de todos los miembros del grupo.
+- [x] Logra crear una versión Draft del código fuente (Git y GitHub)
+- [x] Logra mantener actualizado el Kanban del proyecto
+- [x] Logra mantener actualizado el doc IEEE830
+- [x] Logra mantener actualizado el flujo de las Issues
+
+## Sprint 2
+
+- [x] Logra
+implementar
+formularios
+reactivos
+- [x] Logra crear
+servicios en
+Angular que
+realicen
+peticiones
+HTTP.
+- [x] Logra
+implementar
+DataBinding
+- [x] Logra crear un
+API Rest para
+obtención de
+datos.
+- [x] Logra realizar Commit: queda
+registro de
+participación de
+todos los
+miembros del
+grupo.
+- [x] Logra crear una
+versión Draft del
+código fuente
+(Git y GitHub)
+- [x] Logra mantener
+actualizado el
+Kanban del
+proyecto
+- [x] Logra mantener
+actualizado el
+doc IEEE830
+- [x] Logra mantener
+actualizado el
+flujo de las
+Issues
+
+## Sprint 3
+
+- [x]
+- [x]
 - [x]
 - [x]
