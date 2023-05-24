@@ -68,123 +68,37 @@
 
 ## Sprint 2
 
-- [x] Logra
-implementar
-formularios
-reactivos
-- [x] Logra crear
-servicios en
-Angular que
-realicen
-peticiones
-HTTP.
-- [x] Logra
-implementar
-DataBinding
-- [x] Logra crear un
-API Rest para
-obtención de
-datos.
-- [x] Logra realizar Commit: queda
-registro de
-participación de
-todos los
-miembros del
-grupo.
-- [x] Logra crear una
-versión Draft del
-código fuente
-(Git y GitHub)
-- [x] Logra mantener
-actualizado el
-Kanban del
-proyecto
-- [x] Logra mantener
-actualizado el
-doc IEEE830
-- [x] Logra mantener
-actualizado el
-flujo de las
-Issues
+- [x] Logra implementar formularios reactivos
+- [x] Logra crear servicios en Angular que realicen peticiones HTTP.
+- [x] Logra implementar DataBinding
+- [x] Logra crear un API Rest para obtención de datos.
+- [x] Logra realizar Commit: queda registro de participación de todos los miembros del grupo.
+- [x] Logra crear una versión Draft del código fuente (Git y GitHub)
+- [x] Logra mantener actualizado el Kanban del proyecto
+- [x] Logra mantener actualizado el doc IEEE830
+- [x] Logra mantener actualizado el flujo de las Issues
 
 ## Sprint 3
 
-- [ ] Logra conectar
-los servicios en
-Angular con las
-API Rest
-implementadas
-en Django
-- [ ] Logra
-incorporar
-Login funcional
-con consumo
-de datos.
-- [ ] Logra la
-comunicación
-entre
-componentes
-- [ ] Logra
-implementar
-API con
-funcionalidad
-para login
-+JWT
-- [ ] Logra crear
-CRUD en SQL:
-select- insert -
-update - delete -
-JOIN.
-- [ ] Logra realizar
-Commit: queda
-registro de
-participación de
-todos los
-miembros del
-grupo.
-- [ ] Logra crear una
-versión Draft del
-código fuente
-(Git y GitHub)
-- [ ] Logra mantener
-actualizado el
-Kanban del
-proyecto
-- [ ] Logra mantener
-actualizado el
-doc IEEE830
-- [ ] Logra mantener
-actualizado el
-flujo de las
-Issues
+- [ ] Logra conectar los servicios en Angular con las API Rest implementadas en Django
+- [ ] Logra incorporar Login funcional con consumo de datos.
+- [ ] Logra la comunicación entre componentes
+- [ ] Logra implementar API con funcionalidad para login +JWT
+- [ ] Logra crear CRUD en SQL: select- insert - update - delete - JOIN.
+- [ ] Logra realizar Commit: queda registro de participación de todos los miembros del grupo.
+- [ ] Logra crear una versión Draft del código fuente (Git y GitHub)
+- [ ] Logra mantener actualizado el Kanban del proyecto
+- [ ] Logra mantener actualizado el doc IEEE830
+- [ ] Logra mantener actualizado el flujo de las Issues
 
 ## Sprint 4
 
-- [ ] Logra una
-aplicacion
-funcional
-completa con
-JWT
-implementado
-desde Front
-- [ ] Logra
-implementar el
-manejo de
-errores en
-Servicios
-(Frontend).
-- [ ] Logra
-implementar el
-manejo de
-errores
-(Backend).
-- [ ] Logra realizar
-Commit: queda
-registro de
-participación de
-todos los
-miembros del
-grupo.
-- [ ]
-- [ ]
-- [ ]
+- [ ] Logra una aplicación funcional completa con JWT implementado desde Front
+- [ ] Logra implementar el manejo de errores en Servicios (Frontend).
+- [ ] Logra implementar el manejo de errores (Backend).
+- [ ] Logra realizar Commit: queda registro de participación de todos los miembros del grupo.
+- [ ] Logra crear una versión Release del código fuente (Git y GitHub)
+- [ ] Logra generar un archivo Readme.md
+- [ ] Logra mantener actualizado el Kanban del proyecto
+- [ ] Logra completar el doc IEEE830
+- [ ] Logra mantener actualizado el flujo de las Issues
