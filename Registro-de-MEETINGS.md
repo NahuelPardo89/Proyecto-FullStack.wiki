@@ -66,7 +66,17 @@
 ## Sprint 0
 **Del 10/04/2023 al 21/04/2023**
 
-`Daily 16/04/23`: Reunión para implementar los requisitos del Sprint 0 del proyecto 2023.
+`Daily 12/04/23`: Reunión para hablar sobre los requisitos del Sprint 0 del proyecto 2023.
+`Daily 16/04/23`: Se armó el documento IEEE830 y se empezó a diagramar una base de datos.
+`Daily 18/04/23`: Se habló sobre modificar gran parte del código del proyecto, el cual continuamos con el mismo del año pasado.
+`Daily 19/04/23`: Se acordó la carga de las Us y TK en el tablero Kanban.
+`Daily 20/04/23`: Último repaso de lo que faltaba hacer. Se terminó diagrama BD
+
+## Sprint 1
+**Del 24/04/2023 al 07/05/2023**
+
+
+
 
 
 
