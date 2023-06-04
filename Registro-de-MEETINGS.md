@@ -79,6 +79,28 @@
 ## Sprint 1
 **Del 24/04/2023 al 07/05/2023**
 
+`Daily 24/04/23`: Se habló sobre la base de datos y se pulieron algunas dudas.
+
+`Daily 25/04/23`: Se acordó la carga de Issues que faltaban. También de algunas Us y Tk.
+
+`Daily 26/04/23`: Se repasó lo que ya estaba hecho para ir maquetando los próximos pasos.
+
+'Daily 27/04/23': Se asignaron componentes a cada integrante. Se cargaron módulos y ruteos.
+
+'Daily 28/04/23': Se acordaron colores, fuentes y estilos de la página. Se subió el ruteo base.
+
+'Daily 06/05/23': Acomodamos el ruteo porque tenía algunos errores.
+
+
+## Sprint 2
+**Del 08/05/2023 al 19/05/2023**
+
+
+
+
+
+
+
 
 
 
