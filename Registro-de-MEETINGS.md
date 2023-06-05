@@ -85,15 +85,38 @@
 
 `Daily 26/04/23`: Se repasó lo que ya estaba hecho para ir maquetando los próximos pasos.
 
-'Daily 27/04/23': Se asignaron componentes a cada integrante. Se cargaron módulos y ruteos.
+`Daily 27/04/23`: Se asignaron componentes a cada integrante. Se cargaron módulos y ruteos.
 
-'Daily 28/04/23': Se acordaron colores, fuentes y estilos de la página. Se subió el ruteo base.
+`Daily 28/04/23`: Se acordaron colores, fuentes y estilos de la página. Se subió el ruteo base.
 
-'Daily 06/05/23': Acomodamos el ruteo porque tenía algunos errores.
+`Daily 06/05/23`: Acomodamos el ruteo porque tenía algunos errores.
 
 
 ## Sprint 2
-**Del 08/05/2023 al 19/05/2023**
+**Del 08/05/2023 al 21/05/2023**
+
+`Daily 11/05/23`: División de tareas de Django y Angular.
+
+`Daily 16/05/23`: Nos ocupamos de consumir una api rest y se pusheó página de carrito con su servicio e interfaz.
+
+`Daily 17/05/23`: Creado el servicio que consume la Api.
+
+`Daily 18/05/23`: Se terminó con Productos. Se hizo el back para registrar usuarios y se configuró el servicio de Angular para que haga la petición a la Api. Todo quedó funcionando.
+
+## Sprint 3
+**Del 22/05/2023 al 04/06/2023**
+
+`Daily 24/05/23`: Se dividieron tareas de Productos y Reservas.
+
+`Daily 27/05/23`: Se acordó la tarea de Reservas y Dashboard.
+
+`Daily 31/05/23`: Se revisó el avance de las tareas con Django, también de login y Registro con Angular.
+
+`Daily 02/06/23`: Último repasó de tareas. Se pusheó la app de Reservas e Instalaciones con sus endpoints, serializers, modelos y vistas.
+
+
+
+
 
 
 
