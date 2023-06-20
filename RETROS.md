@@ -108,3 +108,34 @@
 - [ ] responsabilidad
 - [ ] dedicarle el tiempo necesario
 
+## **Sprint 3**  
+22/05/2023 -  04/06/2023  
+
+|Que hicimos bien? | Qué podemos mejorar? |
+| ------ | ------ |
+| Cumplir con las fechas establecidas | Participación de algunos integrantes|
+| apoyarnos como equipo | Mayor compromiso con las tareas|
+|| distribución de tareas|
+| Compromiso con el equipo|  |
+| ||
+
+**Acciones**
+- [ ] distribución de tareas
+- [ ] responsabilidad
+- [ ] dedicarle el tiempo necesario
+
+## **Sprint 4**  
+ 05/06/2023 -  18/06/2023  
+
+|Que hicimos bien? | Qué podemos mejorar? |
+| ------ | ------ |
+| Cumplir con las fechas establecidas | Participación de algunos integrantes|
+| apoyarnos como equipo | Dedicarle el tiempo necesario|
+|| distribución de tareas|
+| Compromiso con el equipo|  |
+| ||
+
+**Acciones**
+- [ ] distribución de tareas
+- [ ] responsabilidad
+- [ ] dedicarle el tiempo necesario
