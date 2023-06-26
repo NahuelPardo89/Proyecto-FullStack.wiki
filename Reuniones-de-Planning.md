@@ -10,3 +10,11 @@ Esta reunión fue un poco más extensa, ya que los requerimientos eran mayores y
 En esta reunión se constató lo que ya estaba hecho del Sprint 2 (ya que algunos puntos ya se habían ido adelantando)  y lo que nos faltaba hacer, con el fin de dividir las tareas y poder así emplear bien nuestro tiempo. También nos sacamos dudas con respecto a todo el material de aprendizaje nuevo, compartiendo videos que nos guíen en esta nueva parte del proyecto. 
 
 # Proyecto E-commerce 2023
+## Planning Sprint 0 
+En nuestra primera reunión se hicieron las primeras planificaciones. Se modificó documento IEEE 830, el cual tuvimos que cambiar por algunas modificaciones del proyecto. También se redactaron las nuevas US y TK.
+
+## Planning Sprint 1 
+
+
+## Planning Sprint 2
+
