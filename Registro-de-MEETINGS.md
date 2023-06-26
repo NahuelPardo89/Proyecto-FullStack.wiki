@@ -114,6 +114,27 @@
 
 `Daily 02/06/23`: Último repasó de tareas. Se pusheó la app de Reservas e Instalaciones con sus endpoints, serializers, modelos y vistas.
 
+`Daily 04/06/23`: Se terminaron tareas de vista de admin de usuario desde el front.
+
+## Sprint 4
+**Del 05/06/2023 al 18/06/2023**
+
+`Daily 06/06/23`: Se revisó el nuevo sprint y se dividieron tareas.
+
+`Daily 09/06/23`: Se habló sobre el carrito el cual agregaba los productos pero no los mostraba.
+
+`Daily 10/06/23`: Se hicieron últimas correcciones del carrito. Y se habló de terminar la parte de perfil del usuario para que este pueda editar sus propios datos.
+
+`Daily 14/06/23`: Se terminaron de resolver las reservas (conexión backy front). Y se acordó la tarea de que se muestren en el dashboard user. 
+
+`Daily 15/06/23`: Se acordó la estética del carrito que ya estaba funcionando. 
+
+`Daily 16/06/23`: Se terminaron las tareas para que se puedan administrar las reservas de todos los usuarios en dashboard de admin.
+
+`Daily 17/06/23`: Se acordaron las tareas para agregar, editar y eliminar instalaciones
+
+`Daily 18/06/23`: Se revisó todo para la entrega del sprint.
+
 
 
 
